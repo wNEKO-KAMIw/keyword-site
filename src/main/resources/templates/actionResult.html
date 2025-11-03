@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org"
+	  xmlns:sec="https://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${title}">実行結果</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<h1 th:text="${title}"></h1>
+<p th:text="${message}"></p>
+<img th:src="${image}" alt="キーワード画像" style="max-width:300px; display:block; margin:10px 0;">
+
+<a th:href="@{/}">トップに戻る</a>
+<a th:href="@{/keywords}" sec:authorize="hasRole('ADMIN')">キーワード管理へ</a>
+</body>
+</html>

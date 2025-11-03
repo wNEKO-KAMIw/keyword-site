@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>キーワード編集</title>
+</head>
+<body>
+<h1>キーワード編集</h1>
+<form th:action="@{/keywords/edit}" method="post">
+    <input type="hidden" name="id" th:value="${keyword.id}">
+    <input type="text" name="name" th:value="${keyword.name}">
+    <button type="submit">更新</button>
+</form>
+<a th:href="@{/keywords}">戻る</a>
+</body>
+</html>

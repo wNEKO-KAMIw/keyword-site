@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+	<link rel="stylesheet" href="/css/style.css">
+<head>
+    <meta charset="UTF-8">
+    <title>キーワードアクションサイト</title>
+</head>
+<body>
+<h1>キーワードアクションサイト</h1>
+
+<form th:action="@{/action}" method="post">
+    <input type="text" name="kw" placeholder="キーワードを入力">
+    <button type="submit">実行</button>
+</form>
+
+<a th:href="@{/keywords}">キーワード管理画面へ</a>
+</body>
+</html>
